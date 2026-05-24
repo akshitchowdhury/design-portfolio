@@ -22,3 +22,17 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Large design source files — not needed by the web app
+*.psd
+*.pdf
+*.ai
+
+# macOS resource fork junk
+._*
+._.DS_Store
+
+# Screenshot/test artefacts
+ss-*.png
+screenshot-*.png
+screenshotter.mjs
